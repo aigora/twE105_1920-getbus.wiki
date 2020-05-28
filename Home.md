@@ -33,3 +33,19 @@ La aplicación te pedirá el nombre y en caso de no haber registrado ese nombre 
 ![](https://github.com/aigora/twE105_1920-getbus/blob/master/Images/Captura13.JPG)
 
 
+Finalmente, el menú más complejo pero aún así muy sencillo de utilizar para el cliente.
+Al entrar en la opción "Comprar billetes", se nos muestran todos los destinos disponibles, teniendo que elegir aquí cual es el que queremos.
+
+![](https://github.com/aigora/twE105_1920-getbus/blob/master/Images/Captura2.JPG)
+
+Tras elegir el destino, se indicará cuantos asientos se quieren reservar y obtendremos el precio total a pagar.
+
+![](https://github.com/aigora/twE105_1920-getbus/blob/master/Images/Captura3.JPG)
+
+A continuación la aplicación nos da la opción de elegir algún refresco o comida para el viaje en caso de quererlo.
+
+![](https://github.com/aigora/twE105_1920-getbus/blob/master/Images/Captura4.JPG)
+
+
+
+
