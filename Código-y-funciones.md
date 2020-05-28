@@ -6,7 +6,7 @@ Solo indicando el nombre en el menú principal abre el fichero y lo muestra al c
 `void leerfichero (char nombreFich[]) {`
 
 Al iniciar la compra de billetes, se indica cuantos se quieren reservar.
-Dos funciones leen un fichero en el que se indican las plazas disponibles para cada destino e indican por pantalla si hay suficientes plazas y en caso de haberlas, modifican el fichero para reservar las plazas.
+Varias funciones leen un fichero en el que se indican las plazas disponibles para cada destino e indican por pantalla si hay suficientes plazas y en caso de haberlas, modifican el fichero para reservar las plazas.
 
 ```
 void guardaplaza (int v[B]) { //ABRE EL FICHERO DE PLAZAS DE CADA BUS Y LO GUARDA EN UN VECTOR
@@ -72,4 +72,10 @@ int llenaPlazas (autobuses bus, int nplazas) { //LLENA LAS PLAZAS DEL BUS
 	}
 	return contador;
 }
+```
+
+
+
+
+```
 ```
