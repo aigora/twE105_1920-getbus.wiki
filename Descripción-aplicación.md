@@ -51,6 +51,12 @@ La siguiente pantalla nos permite registrarnos antes de pagar para que en caso d
 
 ![](https://github.com/aigora/twE105_1920-getbus/blob/master/Images/Captura5.JPG)
 
+![](https://github.com/aigora/twE105_1920-getbus/blob/master/Images/Captura6.JPG)
+
+![](https://github.com/aigora/twE105_1920-getbus/blob/master/Images/Captura7.JPG)
+
+Tras haberte registrado o en el caso de ya estarlo y haberlo comprobado la aplicación, se nos muestra el precio final aplicando el descuento por el registro y se nos pide el número de tarjeta para realizar el pago y terminar la compra.
+
 ![](https://github.com/aigora/twE105_1920-getbus/blob/master/Images/Captura8.JPG)
 
 
