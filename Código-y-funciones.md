@@ -75,6 +75,15 @@ int llenaPlazas (autobuses bus, int nplazas) { //LLENA LAS PLAZAS DEL BUS
 ```
 
 
+Para organizar mejor las plazas y precios de los buses, se usa una estructura en la que se guardan estos dos parámetros. En las funciones anteriores se utiliza el número de plazas y en el menú principal el precio para poder calcularlo al adquirir los billetes.
+```
+typedef struct {
+	int plaza[A];
+	float precio;
+} autobuses;
+```
+
+
 Al realizar el registro, se emplea una función que utiliza un fichero para almacenar los datos de los clientes.
 En ese fichero se guarda el nombre y los apellidos del cliente y su número de teléfono.
 
