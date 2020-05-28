@@ -8,9 +8,13 @@ El menú principal de la aplicación es el siguiente:
 ![](https://github.com/aigora/twE105_1920-getbus/blob/master/Images/Menu%20principal.JPG)
 Desde aquí podemos visualizar los precios y destinos de los buses disponibles,
 ![M-Mirar destinos](https://github.com/aigora/twE105_1920-getbus/blob/master/Images/Mirar%20buses.JPG)
+
 los descuentos que se pueden obtener
+
 ![D-Descuentos disponibles](https://github.com/aigora/twE105_1920-getbus/blob/master/Images/Captura14.JPG)
+
  y la comida y bebida que podemos comprar para el viaje.
+
 ![S-Servicio de comida y bebida](https://github.com/aigora/twE105_1920-getbus/blob/master/Images/Captura15.JPG)
 
 En caso de querer registrarse antes de comprar los billetes, desde el menú principal podemos acceder a la opción registro.
