@@ -5,8 +5,11 @@ La aplicación sirve para ver todos los viajes disponibles (de momento solo con 
 La aplicación también permite a los clientes obtener descuentos, por ejemplo en el caso de que se registren.
 
 El menú principal de la aplicación es el siguiente:
+
 ![](https://github.com/aigora/twE105_1920-getbus/blob/master/Images/Menu%20principal.JPG)
+
 Desde aquí podemos visualizar los precios y destinos de los buses disponibles,
+
 ![M-Mirar destinos](https://github.com/aigora/twE105_1920-getbus/blob/master/Images/Mirar%20buses.JPG)
 
 los descuentos que se pueden obtener
