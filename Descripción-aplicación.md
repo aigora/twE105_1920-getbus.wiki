@@ -63,5 +63,6 @@ Tras haberte registrado o en el caso de ya estarlo y haberlo comprobado la aplic
 ![](https://github.com/aigora/twE105_1920-getbus/blob/master/Images/Captura8.JPG)
 
 
-
-
+La aplicación tiene todas las funcionalidades que habíamos planteado desde un principio.
+Lo único que ha variado respecto a nuestro planteamiento inicial ha sido la forma en la que se llevaban a cabo estas por el código.
+Consideramos que es una aplicación útil y con funcionalidades que pueden ser de ayuda para ahorrar tiempo al cliente siendo esta muy intuitiva y fácil de usar para ayudar y atraer en todo momento al usuario.
