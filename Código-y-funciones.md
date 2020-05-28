@@ -74,6 +74,7 @@ int llenaPlazas (autobuses bus, int nplazas) { //LLENA LAS PLAZAS DEL BUS
 }
 ```
 
+
 Al realizar el registro, se emplea una función que utiliza un fichero para almacenar los datos de los clientes.
 En ese fichero se guarda el nombre y los apellidos del cliente y su número de teléfono.
 
@@ -167,6 +168,7 @@ struct {
 } cliente;
 ```
 
+
 Antes de realizar los registros, la aplicación comprueba que el cliente no es un robot generando un número aleatorio que muestra por pantalla y que el cliente debe introducir de nuevo.
 Para ello se usa una función que genera este número de forma aleatoria.
 
@@ -182,10 +184,155 @@ int numAleatorio (int a) {
 ```
 
 
+Para la reserva de la comida, se utiliza una función que va preguntando al cliente que productos quiere y en caso de quererlos, cuantos quiere.
+Finalmente, la aplicación hace una suma con los productos que se han seleccionado para devolver el numero que es el precio de estos mismos y poder sumarlos al total con los asientos.
 
 ```
+float comida (autobuses bus) { //CALCULA EL COSTE DE SERVICIO DE COMIDA
+	
+	int i, eleccion, selec, num, C = 3;
+	float precioComida[C];
+	float total = 0;
+	
+	for (i = 0; i < C; i++) { //GUARDAMOS EN CADA COMPONENTE DEL VECTOR EL PRECIO DE CADA ARTICULO
+		
+		if (i == 0) {
+			
+			precioComida[i] = 3; //REFRESCO
+		}
+		
+		if (i == 1) {
+			
+			precioComida[i] = 2; //PATATAS
+		}
+		
+		if (i == 2) {
+			
+			precioComida[i] = 5;  //SANDWICH
+		}
+	}
+	
+	system ("pause");
+	system("cls");
+	
+	printf ("Si desea consumir alguno de nuestros articulos pulse 1. En caso contrario pulse 2\n\n");
+	
+	leerfichero("comida.txt");
+	
+	printf ("\n");
+	
+	scanf ("%d", &eleccion);
+	getchar();
+	fflush (stdin);
+	
+	while (eleccion != 1 && eleccion != 2) {
+		
+		printf ("Opcion incorrecta. Por favor, introduzcala de nuevo\n\n");
+		scanf ("%d", &eleccion);
+		getchar();
+	}
+	
+	if (eleccion == 1) {
+		
+		printf ("Desea tomar algun refresco? Pulse 1 en caso afirmativo. Otra tecla en caso contrario\n\n");
+		scanf ("%d", &selec);
+		getchar();
+		fflush (stdin);
+		
+		if (selec == 1) {
+			
+			printf ("Por favor, seleccione el numero de refrescos que desea encargar:\n\n");
+			scanf ("%d", &num);
+			getchar();
+			fflush (stdin);
+			total = precioComida[selec-1]*num;
+		}
+		
+		printf ("Desea tomar patatas fritas? Pulse 2 en caso afirmativo. Otra tecla en caso contrario\n\n");
+		scanf ("%d", &selec);
+		getchar();
+		fflush (stdin);
+		
+		if (selec == 2) {
+			
+			printf ("Por favor, seleccione el numero de bolsas de patatas que desea encargar:\n\n");
+			scanf ("%d", &num);
+			getchar();
+			fflush (stdin);
+			total = total + precioComida[selec-1]*num;
+		}
+		
+		printf ("Desea tomar algun sandwich? Pulse 3 en caso afirmativo. Otra tecla en caso contrario\n\n");
+		scanf ("%d", &selec);
+		getchar();
+		fflush (stdin);
+		
+		if (selec == 3) {
+			
+			printf ("Por favor, seleccione el numero de sandwichs que desea encargar:\n\n");
+			scanf ("%d", &num);
+			getchar();
+			fflush (stdin);
+			total = total + precioComida[selec-1]*num;
+		}
+	}
+	
+	if (eleccion == 2) {
+		
+		printf ("Sentimos que no desee consumir nada durante el viaje. A continuacion comienza el proceso de pago\n\n");
+	}
+	return total;
+}
 ```
+
+
+Para aplicar el descuento al precio final se utiliza una función que llama primero a la función del numero aleatorio y después a la función de registro para comprobar que el cliente está registrado.
+En caso de estarlo modifica el precio y devuelve el precio final con el descuento aplicado.
+
 ```
-```
-```
+float descuentos (float total, char op) { //APLICA EL DESCUENTO A LA CANTIDAD TOTAL
+	
+	op = 'R'; //MODIFICAMOS LA COPIA DEL PARAMETRO PARA USO DE FUNCION REGISTRO
+	
+	int eleccion, naleatorio, codigo;
+	
+	system ("pause");
+	system("cls");
+	
+	printf ("Desea obtener descuento del 10%%? Para ello debe registrarse. 1 - Afirmativo. Otra tecla en caso contrario\n\n");
+	
+	scanf ("%d", &eleccion);
+	getchar();
+	fflush (stdin);
+	
+	if (eleccion == 1) {
+		
+		naleatorio = numAleatorio(1);
+		printf ("Verificacion de codigo: %d\n\n", naleatorio);
+		scanf ("%d", &codigo);
+		getchar();
+		fflush (stdin);
+		
+		system("cls");
+		
+		while (compruebaRobot (codigo, naleatorio) != 1) {
+		
+		    printf ("Introduce de nuevo el codigo: %d\n\n");
+			scanf ("%d", &codigo);
+			getchar();
+		}
+			
+		registro (op);
+		
+		total = total*0.9;
+		printf ("Le agradecemos que haya confiado en nosotros al aplicar su descuento\n\n");
+	}
+	
+	else {
+		
+		printf ("Sentimos que no desee ningun descuento\n\n");
+	}
+	
+	return total;
+}
 ```
