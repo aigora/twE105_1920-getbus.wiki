@@ -348,3 +348,37 @@ float descuentos (float total, char op) { //APLICA EL DESCUENTO A LA CANTIDAD TO
 	return total;
 }
 ```
+
+
+Por ultimo, para realizar el pago, se utiliza el siguiente código.
+Este comprueba que la tarjeta introducida por el usuario tenga 16 dígitos numéricos.
+
+```
+if ((notarjeta == 0) && (op >= 1 && op <= 8)) {
+			
+			printf ("Introduce tu numero de tarjeta:\n\n");
+			
+			scanf ("%s", numtarjeta);
+			
+			fflush (stdin);
+			
+			while (strlen (numtarjeta) != 16) {
+				
+				system ("cls");
+				printf ("ERROR. El numero introducido no tiene 16 cifras. Introduzcalo de nuevo\n\n");
+				scanf ("%s", numtarjeta);
+			}
+			
+			printf ("Su numero de tarjeta se ha guardado correctamente\n\n");
+			
+			for (i = 0; i < 16; i++) {
+				
+				printf ("%c ", numtarjeta[i]);
+			}
+			
+			printf ("\n\nSus tickets se estan imprimiendo. Gracias por confiar en GETBUS. Que tenga un buen viaje\n\n");
+			
+			system ("Pause");
+			getchar();
+			}
+```
