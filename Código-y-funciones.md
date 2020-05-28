@@ -27,7 +27,8 @@ void guardaplaza (int v[B]) { //ABRE EL FICHERO DE PLAZAS DE CADA BUS Y LO GUARD
 	}
 	fclose (buses);
 }
-
+```
+```
 int compruebaPlaza (int v[B], int opcion) {  //ASEGURA QUE EL NUMERO DE PLAZAS INTRODUCIDAS NO SEA SUPERIOR AL DISPONIBLE
 	
 	int nplazas;
@@ -42,7 +43,8 @@ int compruebaPlaza (int v[B], int opcion) {  //ASEGURA QUE EL NUMERO DE PLAZAS I
    }
    return nplazas;	
 }
-
+```
+```
 int compruebaBus (int v[B], int opcion) { //COMPRUEBA SI EL BUS SE ENCUENTRA LLENO
 	
 	int lleno = 0;
@@ -53,7 +55,8 @@ int compruebaBus (int v[B], int opcion) { //COMPRUEBA SI EL BUS SE ENCUENTRA LLE
 	}
 	return lleno;
 }
-
+```
+```
 int llenaPlazas (autobuses bus, int nplazas) { //LLENA LAS PLAZAS DEL BUS
 	
 	int i, contador = 0;
