@@ -19,10 +19,17 @@ los descuentos que se pueden obtener
 
 En caso de querer registrarse antes de comprar los billetes, desde el menú principal podemos acceder a la opción registro.
 Aquí, tras haber introducido un código numérico aleatorio para comprobar que no eres un robot, te permite registrarte.
+
 ![](https://github.com/aigora/twE105_1920-getbus/blob/master/Images/Captura9.JPG)
+
 La aplicación te pedirá el nombre y en caso de no haber registrado ese nombre previamente, pedirá que se introduzca un teléfono de contacto y con esto el cliente estará registrado obteniendo así un descuento del 10%.
+
 ![](https://github.com/aigora/twE105_1920-getbus/blob/master/Images/Captura10.JPG)
+
 ![](https://github.com/aigora/twE105_1920-getbus/blob/master/Images/Captura11.JPG)
+
 ![](https://github.com/aigora/twE105_1920-getbus/blob/master/Images/Captura12.JPG)
+
 ![](https://github.com/aigora/twE105_1920-getbus/blob/master/Images/Captura13.JPG)
+
 
