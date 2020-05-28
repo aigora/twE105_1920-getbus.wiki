@@ -74,8 +74,97 @@ int llenaPlazas (autobuses bus, int nplazas) { //LLENA LAS PLAZAS DEL BUS
 }
 ```
 
+Al realizar el registro, se emplea una función que utiliza un fichero para almacenar los datos de los clientes.
+En ese fichero se guarda el nombre y los apellidos del cliente y su número de teléfono.
+
+La función pide el nombre y en caso de no estar registrado, lo registra pidiendo el número para terminar con el proceso.
+En caso de que el número de teléfono no tenga 9 cifras indica que no es correcto y cuando se termina el registro indica al cliente que obtendrá un descuento del 10%.
+
+```
+void registro (char op) {
+	//COMPRUEBA SI YA ESTAS REGISTRADO Y ADEMAS SI TU NUMERO TIENE 9 CIFRAS
+	
+	FILE *registro;
+	
+	int n = 100, encontrado = 0, longitud;
+	
+	char nom[n];
+	
+	registro = fopen ("registro.txt", "r");
+	
+	printf ("Introduce tu nombre y apellidos\n\n");
+	
+	gets (nom); 
+	
+	while (fgets (cliente.nombre, n, registro) != NULL) {
+		
+		if (strncmp(nom, cliente.nombre, strlen(nom)) == 0) {
+			
+			encontrado = 1;
+		}
+	}
+	
+	fclose (registro);
+	
+	if (encontrado == 1) {
+	
+	   printf ("Tu nombre y numero de telefono ya estan registrados\n\n");
+	   system("pause");
+	}
+	
+	else {
+	
+	registro = fopen ("registro.txt", "a");
+	
+	system("cls");
+	
+	printf ("Tu nombre no figura en el registro.\n\nRegistrate ahora %s:\n\n", nom);
+	
+	strncpy(cliente.nombre,nom, 100);
+	
+	system("pause");
+	
+	system("cls");
+	
+	printf ("Introduce un telefono de contacto\n\n");
+	
+	scanf ("%s", cliente.telefono);
+		
+	longitud = strlen (cliente.telefono);
+			
+	while (longitud != 9) {
+			
+	    printf ("ERROR. Tu numero no tiene 9 cifras\n\n");
+		scanf ("%s", cliente.telefono);
+		longitud = strlen (cliente.telefono);
+	}
+		
+	fputs (cliente.nombre, registro);
+		
+	fprintf (registro, " ");
+	
+	fprintf (registro, "%s", cliente.telefono);
+	
+	fprintf (registro, "\n");
+	
+	fclose (registro);
+	
+	system("cls");
+	
+	printf("Gracias por registrarse en GETBUS. Obtendra un 10 %% de descuento en el pago final\n\n");
+	
+	system("pause");
+	
+	}
+}
+```
 
 
 
+
+```
+```
+```
+```
 ```
 ```
