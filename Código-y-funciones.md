@@ -158,7 +158,28 @@ void registro (char op) {
 	}
 }
 ```
+Esta función se ayuda de una estructura para almacenar los datos de los clientes.
 
+```
+struct {
+    char nombre[100];
+    char telefono[15];
+} cliente;
+```
+
+Antes de realizar los registros, la aplicación comprueba que el cliente no es un robot generando un número aleatorio que muestra por pantalla y que el cliente debe introducir de nuevo.
+Para ello se usa una función que genera este número de forma aleatoria.
+
+```
+int numAleatorio (int a) {
+
+    int num;
+	srand (time(0)); /*GENERADOR NUMERO ALEATORIO*/
+	num = rand()%50001;
+    
+	return num;
+}
+```
 
 
 
