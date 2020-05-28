@@ -6,11 +6,19 @@ La aplicación también permite a los clientes obtener descuentos, por ejemplo e
 
 El menú principal de la aplicación es el siguiente:
 ![](https://github.com/aigora/twE105_1920-getbus/blob/master/Images/Menu%20principal.JPG)
-Desde aquí podemos visualizar los precios y destinos de los buses disponibles, los descuentos que se pueden obtener y la comida y bebida que podemos comprar para el viaje.
+Desde aquí podemos visualizar los precios y destinos de los buses disponibles,
 ![M-Mirar destinos](https://github.com/aigora/twE105_1920-getbus/blob/master/Images/Mirar%20buses.JPG)
-
+los descuentos que se pueden obtener
 ![D-Descuentos disponibles](https://github.com/aigora/twE105_1920-getbus/blob/master/Images/Captura14.JPG)
-
+ y la comida y bebida que podemos comprar para el viaje.
 ![S-Servicio de comida y bebida](https://github.com/aigora/twE105_1920-getbus/blob/master/Images/Captura15.JPG)
 
+En caso de querer registrarse antes de comprar los billetes, desde el menú principal podemos acceder a la opción registro.
+Aquí, tras haber introducido un código numérico aleatorio para comprobar que no eres un robot, te permite registrarte.
+![](https://github.com/aigora/twE105_1920-getbus/blob/master/Images/Captura9.JPG)
+La aplicación te pedirá el nombre y en caso de no haber registrado ese nombre previamente, pedirá que se introduzca un teléfono de contacto y con esto el cliente estará registrado obteniendo así un descuento del 10%.
+![](https://github.com/aigora/twE105_1920-getbus/blob/master/Images/Captura10.JPG)
+![](https://github.com/aigora/twE105_1920-getbus/blob/master/Images/Captura11.JPG)
+![](https://github.com/aigora/twE105_1920-getbus/blob/master/Images/Captura12.JPG)
+![](https://github.com/aigora/twE105_1920-getbus/blob/master/Images/Captura13.JPG)
 
