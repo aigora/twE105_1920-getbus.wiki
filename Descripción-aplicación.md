@@ -43,8 +43,15 @@ Tras elegir el destino, se indicará cuantos asientos se quieren reservar y obte
 ![](https://github.com/aigora/twE105_1920-getbus/blob/master/Images/Captura3.JPG)
 
 A continuación la aplicación nos da la opción de elegir algún refresco o comida para el viaje en caso de quererlo.
+El precio de estos productos se sumará al total con el precio de los asientos.
 
 ![](https://github.com/aigora/twE105_1920-getbus/blob/master/Images/Captura4.JPG)
+
+La siguiente pantalla nos permite registrarnos antes de pagar para que en caso de no haberlo hecho antes, poder disfrutar del descuento que ofrece la aplicación solo por registrarse.
+
+![](https://github.com/aigora/twE105_1920-getbus/blob/master/Images/Captura5.JPG)
+
+![](https://github.com/aigora/twE105_1920-getbus/blob/master/Images/Captura8.JPG)
 
 
 
